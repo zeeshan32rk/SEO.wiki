@@ -23,7 +23,7 @@ The Role of Artwork
 Artwork is one of the most important reasons statement streetwear has become so popular.
 
 Illustrations, characters, handwritten lettering, symbols, and other creative elements can give clothing a distinct personality. The artwork can communicate a certain mood or visual direction while remaining part of a practical everyday garment.
-[[text](url)](https://mattyboychromehearts.com/matty-boy-chrome-hearts-jacket/)![alt](url) uses this relationship between art and clothing to create pieces that feel visually expressive.
+[[text](url)](https://mattyboychromehearts.com/matty-boy-chrome-hearts-jacket/) uses this relationship between art and clothing to create pieces that feel visually expressive.
 
 The artwork becomes part of the identity of the garment rather than simply being an additional decoration.
 
